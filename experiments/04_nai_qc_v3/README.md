@@ -6,7 +6,9 @@ The 08G-R1 summary in outputs/08g_pretraining_leakage/run_20261208T174930_118666
 
 Model inputs and label masks still need validation. Observed negatives are conditional. The evaluation pool includes 13 pairs with incomplete iDist and one unknown sequence. Checks do not cover PPIRef CDR3 overlap or foundation-model pretraining overlap.
 
-Local source — outputs/08h_dataset_freeze/run_20261208T180910_1196559/summary.json
+[Published snapshot](../../data_curation/outputs/) · [Summary](../../data_curation/outputs/summary.json)
+
+Original run — outputs/08h_dataset_freeze/run_20261208T180910_1196559/summary.json
 
 ## Script index
 

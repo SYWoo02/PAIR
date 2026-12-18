@@ -23,14 +23,14 @@ PAIR-3D는 나노바디와 항원의 3차원 구조와 서열을 바탕으로 **
 
 | 데이터셋 | 용도 | 최종 파일명 | 후보 수 |
 | --- | --- | --- | ---: |
-| PPIRef | 사전학습 | `ppiref_pretrain_candidates.csv` | 44,165 |
-| NAI | 파인튜닝용 학습 | `nai_train_candidates.csv` | 2,273 |
-| NAI | 검증 | `nai_validation_candidates.csv` | 284 |
-| NAI | 테스트 | `nai_test_candidates.csv` | 284 |
+| PPIRef | 사전학습 | [`ppiref_pretrain_candidates.csv`](data_curation/outputs/ppiref/ppiref_pretrain_candidates.csv) | 44,165 |
+| NAI | 파인튜닝용 학습 | [`nai_train_candidates.csv`](data_curation/outputs/nai/nai_train_candidates.csv) | 2,273 |
+| NAI | 검증 | [`nai_validation_candidates.csv`](data_curation/outputs/nai/nai_validation_candidates.csv) | 284 |
+| NAI | 테스트 | [`nai_test_candidates.csv`](data_curation/outputs/nai/nai_test_candidates.csv) | 284 |
 
-NAI의 5 Å 기준 잔기 라벨은 `nai_5A_labels.csv.gz`에 저장했습니다. `ppiref_all_interfaces.csv`와 `nai_all_pairs.csv`는 최종 후보 외의 항목도 포함하는 전체 검토 목록입니다.
+NAI의 5 Å 기준 잔기 라벨은 [`nai_5A_labels.csv.gz`](data_curation/outputs/nai/nai_5A_labels.csv.gz)에 저장했습니다. [`ppiref_all_interfaces.csv`](data_curation/outputs/ppiref/ppiref_all_interfaces.csv)와 [`nai_all_pairs.csv`](data_curation/outputs/nai/nai_all_pairs.csv)는 최종 후보 외의 항목도 포함하는 전체 검토 목록입니다.
 
-최종 목록과 라벨은 [V3 데이터 폴더](experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/)에 있습니다. [summary.json](experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/summary.json)에 분할 통계와 파일별 SHA-256 해시를 기록했습니다.
+최종 목록과 라벨은 [V3 데이터 폴더](data_curation/outputs/)에 있습니다. [summary.json](data_curation/outputs/summary.json)에 분할 통계와 파일별 SHA-256 해시를 기록했습니다.
 
 공개본의 파일 경로는 저장소 루트 기준으로 바꾸고 출력 파일 해시를 다시 계산했습니다. 입력 해시는 원본 기준입니다. 원본 구조 파일과 중간 산출물은 별도로 준비해야 합니다.
 

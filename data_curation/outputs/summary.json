@@ -42,12 +42,12 @@
     "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/interface_extraction_deferred.csv": "d8af52705b47fabd6c8c4c817c8242272cebc9fee7095b42357295519bb7cd9c"
   },
   "output_hashes": {
-    "nai_test_candidates.csv": "276cc75012101b85fc64f1a193296e6ea1e85db59f7ce3badcbb9e372269facc",
-    "nai_validation_candidates.csv": "eeb0a33beeec0a8fa972f49a9e3e77573b84d373aabf81b99126aaeb535b6770",
-    "nai_5A_labels.csv.gz": "94bd858a9d55dba404dde10b7c9a6d58bb5eff9da2ea580413c70a8e15380b94",
-    "nai_train_candidates.csv": "749630b2c6fd19082b726d74b5acd45ce48a112808c7cd4c7b38924abba0184e",
-    "nai_all_pairs.csv": "3d8bdbf2eaae78007ca5ac678a841d9d01fe16790fd196cc18baed7cee704a4b",
-    "ppiref_pretrain_candidates.csv": "150aedb7465d1108c108d49f6989164cae5df9d9f1766d8ca8f66561bcf637ff",
-    "ppiref_all_interfaces.csv": "401918b3bd168c1993c2997772554a96650b39a93e93a0dacfd4b36f312d45d1"
+    "nai/nai_test_candidates.csv": "276cc75012101b85fc64f1a193296e6ea1e85db59f7ce3badcbb9e372269facc",
+    "nai/nai_validation_candidates.csv": "eeb0a33beeec0a8fa972f49a9e3e77573b84d373aabf81b99126aaeb535b6770",
+    "nai/nai_5A_labels.csv.gz": "94bd858a9d55dba404dde10b7c9a6d58bb5eff9da2ea580413c70a8e15380b94",
+    "nai/nai_train_candidates.csv": "749630b2c6fd19082b726d74b5acd45ce48a112808c7cd4c7b38924abba0184e",
+    "nai/nai_all_pairs.csv": "3d8bdbf2eaae78007ca5ac678a841d9d01fe16790fd196cc18baed7cee704a4b",
+    "ppiref/ppiref_pretrain_candidates.csv": "150aedb7465d1108c108d49f6989164cae5df9d9f1766d8ca8f66561bcf637ff",
+    "ppiref/ppiref_all_interfaces.csv": "401918b3bd168c1993c2997772554a96650b39a93e93a0dacfd4b36f312d45d1"
   }
 }
