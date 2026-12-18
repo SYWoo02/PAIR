@@ -19,12 +19,18 @@ PAIR-3D는 나노바디와 항원의 3차원 구조와 서열을 바탕으로 **
 
 사전학습용 데이터는 PPIRef50K에서, 파인튜닝용 NAI 데이터는 DeepNano와 SAbDab2에서 수집했습니다. 데이터 출처와 서열–구조 간 대응 관계를 확인하고, 결합에 참여하는 단백질 사슬과 원자 좌표를 검토했습니다. 서열과 결합 부위의 구조적 유사성을 함께 조사해 학습 데이터와 평가 데이터 간 중복을 점검했습니다.
 
-| 용도 | 데이터셋 | 후보 수 |
-| --- | --- | ---: |
-| 사전학습 | PPIRef | 44,165 |
-| 파인튜닝용 학습 | NAI | 2,273 |
-| 검증 | NAI | 284 |
-| 테스트 | NAI | 284 |
+### 최종 후보 목록 및 라벨 파일
+
+| 데이터셋 | 용도 | 최종 파일명 | 후보 수 |
+| --- | --- | --- | ---: |
+| PPIRef | 사전학습 | `ppiref_pretrain_candidates.csv` | 44,165 |
+| NAI | 파인튜닝용 학습 | `nai_train_candidates.csv` | 2,273 |
+| NAI | 검증 | `nai_validation_candidates.csv` | 284 |
+| NAI | 테스트 | `nai_test_candidates.csv` | 284 |
+
+NAI의 5 Å 기준 잔기 라벨은 `nai_5A_labels.csv.gz`에 저장했습니다. `ppiref_all_interfaces.csv`와 `nai_all_pairs.csv`는 최종 후보 외의 항목도 포함하는 전체 검토 목록입니다.
+
+위 파일은 저장소에 포함하지 않았습니다. 로컬 경로는 [환경변수 예시](configs/dataset_v3.env.example)의 `DATASET_V3`에서 확인할 수 있습니다.
 
 NAI 후보는 총 **2,841쌍**입니다. PPIRef 후보 51,529건 중 서열이나 구조 정보를 충분히 확인할 수 없거나 평가 데이터와 유사한 사례 등 7,364건을 제외했습니다.
 
