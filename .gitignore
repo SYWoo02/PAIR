@@ -26,3 +26,19 @@ __pycache__/
 /data_curation/archive/
 /experiments/*/outputs/
 /experiments/*/logs/
+
+# Published V3 snapshot only
+!/experiments/04_nai_qc_v3/outputs/
+/experiments/04_nai_qc_v3/outputs/*
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/
+/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/*
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/
+/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/*
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/nai_5A_labels.csv.gz
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/nai_all_pairs.csv
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/nai_test_candidates.csv
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/nai_train_candidates.csv
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/nai_validation_candidates.csv
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/ppiref_all_interfaces.csv
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/ppiref_pretrain_candidates.csv
+!/experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/summary.json

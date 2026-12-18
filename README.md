@@ -30,7 +30,9 @@ PAIR-3D는 나노바디와 항원의 3차원 구조와 서열을 바탕으로 **
 
 NAI의 5 Å 기준 잔기 라벨은 `nai_5A_labels.csv.gz`에 저장했습니다. `ppiref_all_interfaces.csv`와 `nai_all_pairs.csv`는 최종 후보 외의 항목도 포함하는 전체 검토 목록입니다.
 
-위 파일은 저장소에 포함하지 않았습니다. 로컬 경로는 [환경변수 예시](configs/dataset_v3.env.example)의 `DATASET_V3`에서 확인할 수 있습니다.
+최종 목록과 라벨은 [V3 데이터 폴더](experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/)에 있습니다. [summary.json](experiments/04_nai_qc_v3/outputs/08h_dataset_freeze/run_20261208T180910_1196559/summary.json)에 분할 통계와 파일별 SHA-256 해시를 기록했습니다.
+
+공개본의 파일 경로는 저장소 루트 기준으로 바꾸고 출력 파일 해시를 다시 계산했습니다. 입력 해시는 원본 기준입니다. 원본 구조 파일과 중간 산출물은 별도로 준비해야 합니다.
 
 NAI 후보는 총 **2,841쌍**입니다. PPIRef 후보 51,529건 중 서열이나 구조 정보를 충분히 확인할 수 없거나 평가 데이터와 유사한 사례 등 7,364건을 제외했습니다.
 

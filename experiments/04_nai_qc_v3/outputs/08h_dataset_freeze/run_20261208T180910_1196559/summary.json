@@ -1,0 +1,53 @@
+{
+  "stage": "V3-08H",
+  "dataset_manifest_frozen": true,
+  "training_eligibility_modified": false,
+  "model_input_validation_completed": false,
+  "ppiref_candidates": 44165,
+  "nai_candidates": {
+    "TRAIN": 2273,
+    "VALIDATION": 284,
+    "TEST": 284
+  },
+  "label_rows": 1580037,
+  "primary_cutoff_A": 5,
+  "limitations": [
+    "Candidate manifest freeze only; model-specific input and label-mask validation pending",
+    "Observed negatives conditional; strict and observed masks retained",
+    "Detected similarity control only; 13 evaluation pairs have incomplete iDist and one unknown sequence in full evaluation pool",
+    "PPIRef CDR3 and foundation-model pretraining overlap not controlled"
+  ],
+  "input_hashes": {
+    "experiments/04_nai_qc_v3/outputs/08f_dataset_split/run_20261208T174300_1182896/summary.json": "0e75aa97398011a14b95e44ba88564427a50801044f312c1090f26277695e04d",
+    "experiments/04_nai_qc_v3/outputs/08f_dataset_split/run_20261208T174300_1182896/pair_split_manifest.csv": "3d8bdbf2eaae78007ca5ac678a841d9d01fe16790fd196cc18baed7cee704a4b",
+    "experiments/04_nai_qc_v3/outputs/08f_dataset_split/run_20261208T174300_1182896/component_split_manifest.csv": "8857038df485d9f4511bdc7287343567c5a8ac7298054cd4488b549add7a26fa",
+    "experiments/04_nai_qc_v3/outputs/08f_dataset_split/run_20261208T174300_1182896/split_statistics.csv": "1acbded8d7637d2deb2978f0830a1df0bd357392d876fb7f165c21a33262fc2e",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/summary.json": "f4bdb9e657a74b85cd9f068f827cc078d22bfec18057a9b79b0d2f7584117867",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/NB_short_recovery.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/targets.fasta": "37313205458dd28dc0105c0731e952481d07f3dc85388714f2cf1eb07bcde7a3",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/NB_hits.tsv": "834b752f3d22ea9becbd82664ab7f90ad88bb7813f59b7b23a7df4ea55d1ec8a",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/ppiref_leakage_manifest.csv": "be3b750a45830d8bed7c86202af1d56a5c758cf9afafac2a86faed8fa6481204",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/NB.fasta": "59622c1d31bc9d600f2a18ecdec0772583b50140d41fad2f734fe000b37c1655",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/AG_hits.tsv": "49086af7a9281d344e175f9b097e3aff957eb1ad3c858b91a0617ce037409546",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/AG_short_recovery.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/04_nai_qc_v3/outputs/08g_pretraining_leakage/run_20261208T174930_1186668/AG.fasta": "1877098dd9bc1d4451afffea89c11e6285a33199e8b0c8c05dd688655a42ca65",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/summary.json": "9ad08b445ab4ddea37d1b7563903928b8bbcb4e47539008f7903daa3ad805be0",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/source_mapping_recovery.csv.gz": "2a7e1a261a82a1b8d10374332fa248b441577162613df503faaaa6ea0db7485f",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/label_distribution.csv": "842cc101e47580363fe76df2e7a2d84b88e97a1991fb101964e3fc01613c714e",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/final_pair_registry.csv": "8bbe80dc7216ed40718cec8de9f4b616440b97184f6500e3ca32c6088cff3f7d",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/final_residue_labels.csv.gz": "76b7297479ce037a470cc61d1b43094263f3e9ce969d11abcf5d2896d62e3da6",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/hold_registry.csv": "3576ca5204de8dce86b1cd9890089c9ecd6e6cad6f02a6c714351a50192d1f33",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/final_interface_registry.csv": "627273637716cfc91bf168003c583a4f07d618b6d9039ab1b69b0ca117803e33",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/source_linkage_hold_registry.csv": "7cfa8a3a69d7268c7b43481b9586640576a1a79c6ad2da820ac58a3a0f182c1a",
+    "experiments/04_nai_qc_v3/outputs/07f_final_eligibility/run_20261207T152930_362151/interface_extraction_deferred.csv": "d8af52705b47fabd6c8c4c817c8242272cebc9fee7095b42357295519bb7cd9c"
+  },
+  "output_hashes": {
+    "nai_test_candidates.csv": "276cc75012101b85fc64f1a193296e6ea1e85db59f7ce3badcbb9e372269facc",
+    "nai_validation_candidates.csv": "eeb0a33beeec0a8fa972f49a9e3e77573b84d373aabf81b99126aaeb535b6770",
+    "nai_5A_labels.csv.gz": "94bd858a9d55dba404dde10b7c9a6d58bb5eff9da2ea580413c70a8e15380b94",
+    "nai_train_candidates.csv": "749630b2c6fd19082b726d74b5acd45ce48a112808c7cd4c7b38924abba0184e",
+    "nai_all_pairs.csv": "3d8bdbf2eaae78007ca5ac678a841d9d01fe16790fd196cc18baed7cee704a4b",
+    "ppiref_pretrain_candidates.csv": "150aedb7465d1108c108d49f6989164cae5df9d9f1766d8ca8f66561bcf637ff",
+    "ppiref_all_interfaces.csv": "401918b3bd168c1993c2997772554a96650b39a93e93a0dacfd4b36f312d45d1"
+  }
+}
