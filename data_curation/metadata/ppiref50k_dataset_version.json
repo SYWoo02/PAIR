@@ -1,0 +1,24 @@
+{
+  "dataset": "PPIRef50K",
+  "curation_version": "v1.0",
+  "status": "QC_CANDIDATES_FINALIZED",
+  "total_interfaces": 51755,
+  "pretrain_ready": 39116,
+  "ready_with_flags": 12413,
+  "review": 226,
+  "training_candidates": 51529,
+  "files": {
+    "manifest": "processed/ppiref/ppiref50k_final_manifest.csv",
+    "training_interfaces": "processed/ppiref/ppiref50k_training_interfaces.csv",
+    "full_chain_sequences": "processed/ppiref/ppiref_full_chain_sequences_rebuilt_test.csv",
+    "residue_mapping": "processed/ppiref/ppiref_residue_mapping.csv",
+    "sequence_qc": "processed/ppiref/ppiref50k_rebuilt_test_sequence_qc.csv",
+    "structure_qc": "processed/ppiref/ppiref50k_structure_qc_v2.csv"
+  },
+  "notes": [
+    "Training candidates passed the defined curation QC filters.",
+    "Graph construction success has not yet been validated.",
+    "Flagged interfaces require downstream preprocessing compatibility checks.",
+    "Original and intermediate files are preserved separately."
+  ]
+}

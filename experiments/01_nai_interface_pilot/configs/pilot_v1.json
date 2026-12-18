@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "project": "PAIR-3D",
+  "experiment": "01_nai_interface_pilot",
+  "seed": 42,
+  "pilot_target_instances": 20,
+  "contact": {
+    "method": "minimum_interchain_heavy_atom_distance",
+    "primary_cutoff_angstrom": 5.0,
+    "auxiliary_cutoffs_angstrom": [4.0, 6.0],
+    "max_stored_contact_distance_angstrom": 6.0,
+    "exclude_elements": ["H", "D"],
+    "validation": "kdtree_vs_bruteforce"
+  },
+  "crop": {
+    "view_a": {
+      "type": "contact_core_plus_context",
+      "contact_core_angstrom": 5.0,
+      "context_radius_angstrom": 10.0,
+      "context_metric": "intrachain_ca_distance",
+      "usage": "supervision_only"
+    },
+    "view_b": {
+      "type": "full_observed_partner_chains",
+      "ground_truth_dependent_crop": false,
+      "interchain_ground_truth_features": false,
+      "usage": "encoder_input"
+    }
+  },
+  "structure": {
+    "model_policy": "resolve_from_curated_metadata",
+    "assembly_policy": "resolve_and_audit",
+    "altloc_policy": "audit_then_freeze",
+    "missing_coordinate_policy": "mask_do_not_impute"
+  },
+  "evaluation": {
+    "targets": ["paratope", "epitope"],
+    "invalid_label_policy": "exclude_from_metric",
+    "split_policy": "audit_sequence_and_structure_overlap"
+  }
+}
