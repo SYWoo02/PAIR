@@ -1,0 +1,2 @@
+data_curation/outputs/**/*.csv -text
+data_curation/outputs/**/*.gz binary
